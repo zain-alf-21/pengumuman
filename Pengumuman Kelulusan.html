@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Pengumuman Kelulusan SDN Waru Barat 1</title>
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body{
+        background: linear-gradient(135deg,#b8fff9,#cde8ff,#fff5b8,#ffd9f0);
+        min-height:100vh;
+        color:#333;
+    }
+
+    .container{
+        width:90%;
+        max-width:1100px;
+        margin:auto;
+        padding:30px 0;
+    }
+
+    .card{
+        background:white;
+        border-radius:25px;
+        padding:35px;
+        box-shadow:0 10px 30px rgba(0,0,0,0.1);
+        margin-bottom:30px;
+    }
+
+    h1{
+        text-align:center;
+        color:#008b8b;
+        margin-bottom:20px;
+        font-size:35px;
+    }
+
+    h2{
+        color:#1e88e5;
+        margin-bottom:15px;
+    }
+
+    p{
+        text-align:justify;
+        line-height:1.8;
+        font-size:17px;
+    }
+
+    .countdown{
+        text-align:center;
+        margin-top:30px;
+    }
+
+    .timer{
+        display:flex;
+        justify-content:center;
+        gap:20px;
+        flex-wrap:wrap;
+        margin-top:20px;
+    }
+
+    .time-box{
+        background:#00bcd4;
+        color:white;
+        padding:20px;
+        border-radius:20px;
+        min-width:120px;
+        box-shadow:0 5px 15px rgba(0,0,0,0.15);
+    }
+
+    .time-box h3{
+        font-size:40px;
+    }
+
+    .btn{
+        display:inline-block;
+        margin-top:30px;
+        background:#ff4081;
+        color:white;
+        padding:15px 35px;
+        border-radius:50px;
+        text-decoration:none;
+        font-size:20px;
+        font-weight:bold;
+        transition:0.3s;
+    }
+
+    .btn:hover{
+        background:#e91e63;
+        transform:scale(1.05);
+    }
+
+    .center{
+        text-align:center;
+    }
+
+    .input-box{
+        margin-top:25px;
+        display:flex;
+        gap:15px;
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    input{
+        width:350px;
+        max-width:100%;
+        padding:15px;
+        border-radius:15px;
+        border:2px solid #00acc1;
+        font-size:18px;
+    }
+
+    button{
+        padding:15px 30px;
+        border:none;
+        background:#1e88e5;
+        color:white;
+        border-radius:15px;
+        font-size:18px;
+        cursor:pointer;
+        transition:0.3s;
+    }
+
+    button:hover{
+        background:#1565c0;
+    }
+
+    .result{
+        margin-top:30px;
+    }
+
+    table{
+        width:100%;
+        border-collapse:collapse;
+        margin-top:20px;
+    }
+
+    table th{
+        background:#00acc1;
+        color:white;
+        padding:12px;
+    }
+
+    table td{
+        padding:12px;
+        border:1px solid #ddd;
+        text-align:center;
+    }
+
+    .lulus{
+        color:green;
+        font-weight:bold;
+    }
+
+    .notif{
+        background:#fff3cd;
+        color:#856404;
+        padding:18px;
+        border-radius:15px;
+        margin-top:20px;
+        text-align:center;
+        font-weight:bold;
+        font-size:18px;
+    }
+
+    footer{
+        text-align:center;
+        padding:20px;
+        color:#444;
+        font-weight:bold;
+    }
+
+    @media(max-width:600px){
+        h1{
+            font-size:26px;
+        }
+
+        .time-box{
+            min-width:90px;
+        }
+
+        .time-box h3{
+            font-size:28px;
+        }
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <!-- BERANDA -->
+    <div class="card" id="home">
+
+        <h1>
+            Pengumuman Kelulusan Siswa Kelas 6
+            SD Negeri Waru Barat 1
+            Tahun Ajaran 2025/2026
+        </h1>
+
+        <h2>Sambutan Kepala Sekolah</h2>
+
+        <p>
+            Assalamu’alaikum Warahmatullahi Wabarakatuh.
+            Puji syukur kehadirat Allah SWT atas rahmat dan karunia-Nya,
+            sehingga siswa-siswi kelas 6 SD Negeri Waru Barat 1 Tahun Ajaran
+            2025/2026 dapat menyelesaikan pendidikan dengan baik.
+            Kami mengucapkan selamat kepada seluruh peserta didik yang telah
+            berjuang dengan sungguh-sungguh selama menempuh pendidikan di
+            sekolah ini.
+        </p>
+
+        <br>
+
+        <p>
+            Semoga ilmu yang diperoleh dapat menjadi bekal untuk melanjutkan
+            pendidikan ke jenjang berikutnya serta menjadi generasi yang
+            berakhlak mulia, cerdas, dan membanggakan keluarga, sekolah,
+            agama, serta bangsa.
+        </p>
+
+        <div class="countdown">
+
+            <h2>Hitung Mundur Pengumuman Kelulusan</h2>
+
+            <div class="timer">
+
+                <div class="time-box">
+                    <h3 id="days">0</h3>
+                    <p>Hari</p>
+                </div>
+
+                <div class="time-box">
+                    <h3 id="hours">0</h3>
+                    <p>Jam</p>
+                </div>
+
+                <div class="time-box">
+                    <h3 id="minutes">0</h3>
+                    <p>Menit</p>
+                </div>
+
+                <div class="time-box">
+                    <h3 id="seconds">0</h3>
+                    <p>Detik</p>
+                </div>
+
+            </div>
+
+            <div class="center">
+                <a href="#cek" class="btn">
+                    CEK KELULUSAN
+                </a>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- CEK KELULUSAN -->
+    <div class="card" id="cek">
+
+        <h1>Cek Kelulusan</h1>
+
+        <div class="input-box">
+            <input type="text" id="nisnInput" placeholder="Masukkan NISN Anda">
+            <button onclick="cekKelulusan()">CEK</button>
+        </div>
+
+        <div id="hasil" class="result"></div>
+
+    </div>
+
+</div>
+
+<footer>
+    © 2026 SD Negeri Waru Barat 1
+</footer>
+
+<script>
+
+const dataSiswa = [
+
+{
+nama:"ABELKA RIZQIN ALFARIZY",
+nis:"4380",
+nisn:"0132877602",
+tempat:"Pamekasan",
+tanggal:"02 April 2013",
+status:"LULUS"
+},
+
+{
+nama:"ACHMAD MIDKHOM FAIZ",
+nis:"4381",
+nisn:"0146975167",
+tempat:"Pamekasan",
+tanggal:"05 Februari 2014",
+status:"LULUS"
+},
+
+{
+nama:"AL GHAZALI TSAQIB RABBANI",
+nis:"4383",
+nisn:"0142623668",
+tempat:"Pamekasan",
+tanggal:"31 Mei 2014",
+status:"LULUS"
+},
+
+{
+nama:"ANINDITA NAILA FARHANA",
+nis:"4384",
+nisn:"0132157557",
+tempat:"Pamekasan",
+tanggal:"17 Desember 2013",
+status:"LULUS"
+},
+
+{
+nama:"AULIA IZZATUN NISA",
+nis:"4385",
+nisn:"0134699912",
+tempat:"Pamekasan",
+tanggal:"19 Desember 2013",
+status:"LULUS"
+},
+
+{
+nama:"AZKA ALDRIC MANSYUR",
+nis:"4386",
+nisn:"0123654932",
+tempat:"Pamekasan",
+tanggal:"18 Desember 2012",
+status:"LULUS"
+},
+
+{
+nama:"BILAL MUAFA ELYASIN",
+nis:"4632",
+nisn:"3131602748",
+tempat:"Pamekasan",
+tanggal:"03 Agustus 2013",
+status:"LULUS"
+},
+
+{
+nama:"DZAKIRA GAELENIA ROFIQI",
+nis:"4388",
+nisn:"0139892464",
+tempat:"Pamekasan",
+tanggal:"11 Agustus 2013",
+status:"LULUS"
+},
+
+{
+nama:"FANI AULIA AZZAHRAH",
+nis:"4389",
+nisn:"0137404842",
+tempat:"Pamekasan",
+tanggal:"15 Mei 2013",
+status:"LULUS"
+},
+
+{
+nama:"FATHAN AFRILIAN ALGHALIBIE",
+nis:"4633",
+nisn:"0145645082",
+tempat:"Pamekasan",
+tanggal:"01 April 2014",
+status:"LULUS"
+},
+
+{
+nama:"HAFIZA KHAIRA LUBNA",
+nis:"4390",
+nisn:"0135961560",
+tempat:"Pamekasan",
+tanggal:"13 Desember 2013",
+status:"LULUS"
+}
+
+];
+
+// =======================
+// TANGGAL PENGUMUMAN
+// =======================
+
+const tanggalPengumuman = new Date("2026-06-02T10:00:00+07:00");
+
+// =======================
+// COUNTDOWN
+// =======================
+
+const days = document.getElementById("days");
+const hours = document.getElementById("hours");
+const minutes = document.getElementById("minutes");
+const seconds = document.getElementById("seconds");
+
+setInterval(() => {
+
+    const now = new Date().getTime();
+    const distance = tanggalPengumuman - now;
+
+    const d = Math.floor(distance / (1000 * 60 * 60 * 24));
+    const h = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+    const m = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+    const s = Math.floor((distance % (1000 * 60)) / 1000);
+
+    days.innerHTML = d;
+    hours.innerHTML = h;
+    minutes.innerHTML = m;
+    seconds.innerHTML = s;
+
+},1000);
+
+// =======================
+// CEK KELULUSAN
+// =======================
+
+function cekKelulusan(){
+
+    const input = document.getElementById("nisnInput").value.trim();
+    const hasil = document.getElementById("hasil");
+
+    const sekarang = new Date();
+
+    // ADMIN TAMPIL SEMUA
+    if(input === "ADMINWB1"){
+
+        tampilSemua();
+        return;
+    }
+
+    // ADMIN CEK SPESIFIK
+    if(input.startsWith("ADMINWB1 ")){
+
+        const nisnAdmin = input.replace("ADMINWB1 ","").trim();
+
+        const siswaAdmin = dataSiswa.find(
+            s => s.nisn === nisnAdmin
+        );
+
+        if(siswaAdmin){
+
+            tampilSiswa(siswaAdmin);
+        }else{
+
+            hasil.innerHTML = `
+                <div class="notif">
+                    NISN Tidak ditemukan, harap cek kembali NISN Anda.
+                </div>
+            `;
+        }
+
+        return;
+    }
+
+    // SEBELUM PENGUMUMAN
+    if(sekarang < tanggalPengumuman){
+
+        hasil.innerHTML = `
+            <div class="notif">
+                Pengumuman Kelulusan Belum Bisa Dilihat.
+                Harap dicek sesuai waktu yang telah ditentukan.
+            </div>
+        `;
+
+        return;
+    }
+
+    // CEK SISWA
+    const siswa = dataSiswa.find(
+        s => s.nisn === input
+    );
+
+    if(siswa){
+
+        tampilSiswa(siswa);
+
+    }else{
+
+        hasil.innerHTML = `
+            <div class="notif">
+                NISN Tidak ditemukan, harap cek kembali NISN Anda.
+            </div>
+        `;
+    }
+
+}
+
+// =======================
+// TAMPIL 1 SISWA
+// =======================
+
+function tampilSiswa(s){
+
+    const hasil = document.getElementById("hasil");
+
+    hasil.innerHTML = `
+        <table>
+
+            <tr>
+                <th>Nama</th>
+                <td>${s.nama}</td>
+            </tr>
+
+            <tr>
+                <th>NIS</th>
+                <td>${s.nis}</td>
+            </tr>
+
+            <tr>
+                <th>NISN</th>
+                <td>${s.nisn}</td>
+            </tr>
+
+            <tr>
+                <th>Tempat, Tanggal Lahir</th>
+                <td>${s.tempat}, ${s.tanggal}</td>
+            </tr>
+
+            <tr>
+                <th>Status Kelulusan</th>
+                <td class="lulus">${s.status}</td>
+            </tr>
+
+        </table>
+    `;
+}
+
+// =======================
+// TAMPIL SEMUA
+// =======================
+
+function tampilSemua(){
+
+    const hasil = document.getElementById("hasil");
+
+    let html = `
+        <table>
+
+            <tr>
+                <th>No</th>
+                <th>Nama</th>
+                <th>NISN</th>
+                <th>Status</th>
+            </tr>
+    `;
+
+    dataSiswa.forEach((s,index)=>{
+
+        html += `
+            <tr>
+                <td>${index+1}</td>
+                <td>${s.nama}</td>
+                <td>${s.nisn}</td>
+                <td class="lulus">${s.status}</td>
+            </tr>
+        `;
+    });
+
+    html += `</table>`;
+
+    hasil.innerHTML = html;
+}
+
+</script>
+
+</body>
+</html>
